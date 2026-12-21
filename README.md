@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://hali.gtltechnology.it"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://hali.gtlgroup.it"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/gtl7os/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://gtltechnology.it">GTL Technology</a> &nbsp;·&nbsp;
+  <a href="https://gtlgroup.it">GTL Group</a> &nbsp;·&nbsp;
   <a href="mailto:Ali.hossam@outlook.it">Email</a>
 </p>
 
@@ -27,7 +27,7 @@ Over three years at **Experim S.r.l.** I grew from Helpdesk to System Administra
 
 ### Italiano
 
-Specialista IT presso **NOLECOM SRL** e titolare di **GTL Technology**. Metto in sicurezza e gestisco infrastrutture IT — dall'hardening degli endpoint all'amministrazione Windows/Linux, fino a reti e automazione.
+Specialista IT presso **NOLECOM SRL** e titolare di **GTL Group**. Metto in sicurezza e gestisco infrastrutture IT — dall'hardening degli endpoint all'amministrazione Windows/Linux, fino a reti e automazione.
 
 In tre anni in **Experim S.r.l.** sono cresciuto da Helpdesk a System Administrator e poi Esperto di Cybersecurity, con un progetto enterprise presso **KPMG**.
 
@@ -56,5 +56,5 @@ In tre anni in **Experim S.r.l.** sono cresciuto da Helpdesk a System Administra
 ---
 
 <p align="center">
-  <a href="https://hali.gtltechnology.it">hali.gtltechnology.it</a>
+  <a href="https://hali.gtlgroup.it">hali.gtlgroup.it</a>
 </p>
