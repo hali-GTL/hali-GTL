@@ -16,7 +16,7 @@
 
 ### English
 
-IT Support Specialist at **NOLECOM SRL** and founder of **GTL Technology**. I secure and run IT infrastructures — from endpoint hardening and Windows/Linux administration to networking and automation.
+IT Support Specialist at **NOLECOM SRL** and founder of **GTL Group**. I secure and run IT infrastructures — from endpoint hardening and Windows/Linux administration to networking and automation.
 
 Over three years at **Experim S.r.l.** I grew from Helpdesk to System Administrator and then Cybersecurity Specialist, including an enterprise project at **KPMG**.
 
